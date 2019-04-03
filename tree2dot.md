@@ -44,3 +44,14 @@ The filled subgraph box encloses everything in the folder that is specified. If 
 
 ![Grey Subgraphs](http://www.villaadrasteia.com/github/tools_04.png)
 
+The DOT sources for the earlier pictures have just been added to the tools repo so now the graph looks like this ("code" subgraph was changed to green with --greensubgraphs):
+
+`tree2dot.py -t tools -o tools -f gold2 --greenfiles tree2dot.py --redfiles LICENSE --greensubgraphs tree2dot/src/code`
+
+![Grey Subgraphs](http://www.villaadrasteia.com/github/tools_05.png)
+
+It's often useful to show the file size along with its name. The --size (or -s for short) option does this:
+
+`tree2dot.py -t tools -o tools -s -f gold2 --greenfiles tree2dot.py --redfiles LICENSE --greensubgraphs tree2dot/src/code --orangesubgraphs tree2dot/src/dot`
+
+![Grey Subgraphs](http://www.villaadrasteia.com/github/tools_06.png)
