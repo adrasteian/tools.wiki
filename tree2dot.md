@@ -11,4 +11,4 @@ For example the following command pointed at this repo
 `dot -Tpng tools.dot -o tools.png`
 
 Here's the resultant graph
-![Tools](http://www.villaadrasteia.com/public_html/github/tools.png)
+![Tools](http://www.villaadrasteia.com/github/tools.png)
