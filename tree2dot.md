@@ -34,4 +34,7 @@ The "subgraphs" group of options let you specify lists of folders (along with th
 
 ![Grey Subgraphs](http://www.villaadrasteia.com/github/tools_03.png)
 
+Notice that tree2dot also added a key box to the subgraph color - generally you will want to highlight more than one group of folders, the key provides a useful summary (ToDo: Option to provide label in key for corresponding color. Workaround is to manually edit the generated DOT, not difficult).
+
+By default the fill color for the subgraph is a random shade of gray, and dark fill colors lead to an automatic switch in font color from black to white so that the text remains legible.
 
