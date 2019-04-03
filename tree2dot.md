@@ -12,3 +12,11 @@ Next tools.dot can be converted to a .png file using this command:
 
 Here's the resultant graph:
 ![Tools](http://www.villaadrasteia.com/github/tools.png)
+
+tree2dot has lots of fairly intuitive command line options so a good way to get the result you want is to improvise at the command line. For instance you can list files that you would like to highlight with a green ellipse like this:
+
+`tree2dot.py -t tools -o tools -f gold2 --greenfiles tree2dot.py,LICENSE`
+
+This command leads to the following graph:
+
+![Green Files](http://www.villaadrasteia.com/github/tools_01.png)
