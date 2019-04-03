@@ -27,3 +27,11 @@ Or maybe you would like to highlight a problem with a file - use this:
 `tree2dot.py -t tools -o tools -f gold2 --greenfiles tree2dot.py --redfiles LICENSE`
 
 ![Green Files](http://www.villaadrasteia.com/github/tools_02.png)
+
+The "subgraphs" group of options let you specify lists of folders (along with their contents) to be highlighted in a common color:
+
+`tree2dot.py -t tools -o tools_03 -f gold2 --greenfiles tree2dot.py --redfiles LICENSE --graysubgraphs tree2dot/src/code/tree2dot`
+
+![Grey Subgraphs](http://www.villaadrasteia.com/github/tools_03.png)
+
+
